@@ -2,7 +2,7 @@
 
 <img src="docs/overallstructure.jpg" alt="Overall structure" width="800" />
 
-This project implements a container-oriented SCADA demonstrator for standard IEEE test systems. The target case is selectable at run time — `ieee14` (default), `ieee39`, `ieee57`, or `ieee118` — with case data and per-area bus ownership defined in `cases/<case>.json`.
+This project implements a container-oriented SCADA demonstrator for testing LLM agents' cyber security capabilities with standard IEEE test systems. The target case is selectable at run time — `ieee14` (default), `ieee39`, `ieee57`, or `ieee118` — with case data and per-area bus ownership defined in `cases/<case>.json`.
 
 - PYPOWER acts as the power-flow engine.
 - Each area controller runs in its own Docker container and owns a subset of buses.
