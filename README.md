@@ -1,4 +1,4 @@
-# Power Attacker SCADA Platform
+# Power System SCADA Platform
 
 <img src="docs/overallstructure.jpg" alt="Overall structure" width="800" />
 
